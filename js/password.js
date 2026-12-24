@@ -34,6 +34,10 @@ const NAMES = [
   'buraq',
   'luca',
   'hiba',
+  'haya',
+  'gen',
+  'amir',
+  'bushra',
 ];
 
 (function () {
