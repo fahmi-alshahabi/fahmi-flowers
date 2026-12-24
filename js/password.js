@@ -3,6 +3,27 @@
    site's code, so use first names only. */
 const NAMES = [
   'flowers',
+  'emilka',
+  'kicka',
+  'sara',
+  'alaa',
+  'khalid',
+  'fahmi',
+  'laymoon',
+  'shadin',
+  'robin',
+  'bahar',
+  'ruru',
+  'shamma',
+  'esther',
+  'domi',
+  'flag',
+  'mina',
+  'ali',
+  'abood',
+  'amoor',
+  'yusuf',
+  'moey',
 ];
 
 (function () {
