@@ -24,6 +24,7 @@ const NAMES = [
   'amoor',
   'yusuf',
   'moey',
+  'baru',
 ];
 
 (function () {
