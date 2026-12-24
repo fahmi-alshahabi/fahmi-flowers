@@ -26,6 +26,11 @@ const NAMES = [
   'moey',
   'baru',
   'yolan',
+  'kiki',
+  'amelie',
+  'martina',
+  'jawaher',
+  'pia',
 ];
 
 (function () {
