@@ -33,6 +33,7 @@ const NAMES = [
   'pia',
   'buraq',
   'luca',
+  'hiba',
 ];
 
 (function () {
