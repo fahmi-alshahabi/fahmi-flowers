@@ -31,6 +31,7 @@ const NAMES = [
   'martina',
   'jawaher',
   'pia',
+  'buraq',
 ];
 
 (function () {
